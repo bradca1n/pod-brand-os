@@ -435,7 +435,7 @@ export const PAGES = {
       ${hero('POD Design', 'Resources', 'Logos, colours and fonts, ready to download and use.')}
       ${list('For screen', [['Logo suite (SVG)', 'downloads/POD-logo-suite-SVG.zip'], ['Logo suite (PNG)', 'downloads/POD-logo-suite-PNG.zip'], ['POD icon (SVG)', 'downloads/POD-icon.svg']])}
       ${list('For print', [['Colour values (PDF)', 'downloads/POD-colour-values.pdf']])}
-      ${list('Fonts', [['STK Bureau Serif (OTF)', 'downloads/STK-Bureau-Serif-OTF.zip'], ['Inter (Google Fonts)', 'https://fonts.google.com/specimen/Inter', 'Open ↗', true]])}
+      ${list('Fonts', [['Inter (Google Fonts)', 'https://fonts.google.com/specimen/Inter', 'Open ↗', true]])}
       ${catalogue()}
       <nav class="foot" aria-label="Brand guidelines sections"><a href="brand-guidelines.html#logo">Logo</a><a href="brand-guidelines.html#colour">Colour</a><a href="brand-guidelines.html#typography">Typography</a><a href="brand-guidelines.html#imagery">Imagery</a></nav>`;
     },

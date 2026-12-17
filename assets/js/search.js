@@ -28,7 +28,6 @@ const RESOURCES = [
   ['Logo suite (PNG)', 'logos logo files download'],
   ['POD icon (SVG)', 'logo icon favicon symbol download'],
   ['Colour values (PDF)', 'colours colors hex rgb cmyk print download'],
-  ['STK Bureau Serif (OTF)', 'fonts font serif download'],
   ['Inter (Google Fonts)', 'fonts font sans'],
 ];
 

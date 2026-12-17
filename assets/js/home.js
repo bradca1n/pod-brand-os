@@ -33,6 +33,9 @@ const ASSETS = [
   ...[['Reference', 202, 108, 141, 152], ['Concept sketch', 879, 131, 130, 115], ['Moodboard', 1118, 167, 181, 241],
     ['Reference photo', 236, 502, 255, 319], ['Colour study', 259, 526, 100, 100], ['Concept post', 1000, 676, 306, 120]]
     .map(([l, x, y, w, h]) => ['research', x, y, w, h, slot(l)]),
+  // Toolshed: placeholders for the tools to come, either side of its title.
+  ...[['Marketing management tool', 180, 610, 306, 120], ['Deck builder', 970, 560, 255, 200]]
+    .map(([l, x, y, w, h]) => ['toolshed', x, y, w, h, slot(l)]),
   ...[['Template', 1097, 78, 141, 152], ['Logo file', 432, 101, 130, 115], ['Document', 141, 137, 181, 241],
     ['Post template', 949, 472, 255, 319], ['Icon', 1081, 496, 100, 100], ['Font specimen', 274, 461, 306, 120]]
     .map(([l, x, y, w, h]) => ['resources', x, y, w, h, slot(l)]),
@@ -50,6 +53,7 @@ const GUIDES = [
   ['brand', 'Brand Guidelines', 'brand-guidelines.html'],
   ['marketing', 'Marketing Guidelines', 'marketing-guidelines.html'],
   ['research', 'Research Centre', 'research-centre.html'],
+  ['toolshed', 'Toolshed', 'toolshed.html'],
   ['resources', 'Resources', 'resources.html'],
 ];
 

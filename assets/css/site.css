@@ -431,12 +431,14 @@ main.home-page { width: auto; max-width: none; margin: 0; padding: 0; display: b
 .asset { position: absolute; opacity: 0; transform: translateY(18px) scale(.96); transition: opacity .3s ease, transform .4s ease; }
 .asset .drift { width: 100%; height: 100%; animation: drift var(--dur) ease-in-out infinite alternate; animation-play-state: paused; }
 .home-stage[data-on="brand"] .asset[data-g="brand"], .home-stage[data-on="marketing"] .asset[data-g="marketing"],
-.home-stage[data-on="research"] .asset[data-g="research"], .home-stage[data-on="resources"] .asset[data-g="resources"] {
+.home-stage[data-on="research"] .asset[data-g="research"], .home-stage[data-on="resources"] .asset[data-g="resources"],
+.home-stage[data-on="toolshed"] .asset[data-g="toolshed"] {
   opacity: 1; transform: none;
   transition: opacity .6s ease calc(var(--i) * 70ms), transform .9s cubic-bezier(.2,.7,.2,1) calc(var(--i) * 70ms);
 }
 .home-stage[data-on="brand"] [data-g="brand"] .drift, .home-stage[data-on="marketing"] [data-g="marketing"] .drift,
-.home-stage[data-on="research"] [data-g="research"] .drift, .home-stage[data-on="resources"] [data-g="resources"] .drift { animation-play-state: running; }
+.home-stage[data-on="research"] [data-g="research"] .drift, .home-stage[data-on="resources"] [data-g="resources"] .drift,
+.home-stage[data-on="toolshed"] [data-g="toolshed"] .drift { animation-play-state: running; }
 @keyframes drift { to { transform: translate(var(--dx), var(--dy)) rotate(var(--r)); } }
 .asset img { width: 100%; height: 100%; object-fit: cover; }
 .lockup-mini { position: relative; width: 100%; height: 100%; border-radius: 5.752px; background: var(--surface); }

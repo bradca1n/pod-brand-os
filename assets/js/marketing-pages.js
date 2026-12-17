@@ -381,10 +381,10 @@ export const PAGES = {
   'photography': { section: 'Imagery', sub: 'Stock imagery', html: () => `
     ${hero('Imagery', 'Stock imagery', 'Real people in the middle of their work. Warm, natural and a little observed, never posed for the camera.')}
     <section class="block tight">
-      <div class="row four photos">
-        ${['02', '06', '03', '04', '01', '05', '07'].map((n) => `<img class="photo-ex" src="${IMG}photo/stock-${n}.webp" alt="Example stock photo" loading="lazy">`).join('')}
+      <div class="row photos">
+        ${['01', '02', '03'].map((n) => `<img class="photo-ex" src="assets/img/photography/human-${n}.jpg" alt="Example photo of people at work" loading="lazy">`).join('')}
       </div>
-      <p class="cap">Examples. Several are watermarked previews: license the image before it goes into a post.</p>
+      <p class="cap">${nb('Examples from the human photography in the brand guidelines. Any stock image needs a licence before it goes into a post.')}</p>
     </section>
     <section class="block tight">
       ${sec('What to look for')}

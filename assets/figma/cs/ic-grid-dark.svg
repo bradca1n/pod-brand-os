@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="266.531" height="277.913" viewBox="0 0 266.531 277.913" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Clear space grid">
+<line id="Grid line" x1="56.9564" y1="2.28882e-05" x2="56.9564" y2="277.913" stroke="#3A3A3C"/>
+<line id="Grid line_2" x1="210.574" y1="2.28882e-05" x2="210.574" y2="277.913" stroke="#3A3A3C"/>
+<line id="Grid line_3" y1="55.9564" x2="266.531" y2="55.9564" stroke="#3A3A3C"/>
+<line id="Grid line_4" y1="220.956" x2="266.531" y2="220.956" stroke="#3A3A3C"/>
+<rect id="Clear space boundary" x="0.5" y="0.500023" width="265.531" height="276.913" stroke="#3A3A3C"/>
+</g>
+</svg>

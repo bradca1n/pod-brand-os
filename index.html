@@ -3,15 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>POD brand guidelines</title>
-<meta name="description" content="POD brand guidelines: logo, colour, typography, imagery, illustration, motion and downloadable resources.">
+<title>POD Design</title>
+<meta name="description" content="POD Design: brand guidelines, marketing guidelines, the Research Centre and resources in one place.">
 <link rel="icon" type="image/svg+xml" href="downloads/POD-icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <link rel="preload" href="assets/fonts/STKBureauSerif-Book.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
-<link rel="stylesheet" href="assets/css/pod-manager-ui.css">
 <script>
   // Set the theme before first paint: a saved choice wins, then the system setting.
   try {
@@ -20,21 +19,9 @@
   } catch (e) { document.documentElement.dataset.theme = 'light'; }
 </script>
 </head>
-<body>
-<header class="top">
-  <a class="chip home" href="#logo" aria-label="POD brand guidelines home">
-    <img class="only-light" src="assets/figma/pod-icon-btn.svg" alt="">
-    <img class="only-dark" src="assets/figma/pod-icon-btn-dark.svg" alt="">
-  </a>
-  <p class="page-title"><span class="title-text">Guidelines</span></p>
-  <button class="page-title menu-btn" type="button" aria-expanded="false" aria-controls="nav">Guidelines</button>
-  <button class="chip mode" type="button" aria-label="Switch to dark mode">
-    <img class="only-light" src="assets/figma/mode-switch.svg" alt="">
-    <img class="only-dark" src="assets/figma/mode-switch-dark.svg" alt="">
-  </button>
-</header>
-<nav class="nav" id="nav" aria-label="Guidelines"></nav>
-<main id="page" tabindex="-1"></main>
-<script type="module" src="assets/js/app.js"></script>
+<body class="is-home">
+<header class="top"></header>
+<main id="page" class="home-page"></main>
+<script type="module" src="assets/js/home.js"></script>
 </body>
 </html>

@@ -56,7 +56,7 @@ function route() {
     a.toggleAttribute('aria-current', on);
   });
   main.querySelector('.board').innerHTML = board(RESEARCH.filter(item.test), item.hash === 'all');
-  document.title = `${item.hash === 'all' ? 'Research Centre' : `${item.label} · Research Centre`} · POD Design`;
+  document.title = `${item.hash === 'all' ? 'Research Centre' : `${item.label} · Research Centre`} · POD Brand OS`;
   closeMenu();
   revealContent(main, first ? '.hero > *, .toolbar, .rc' : '.rc');
   first = false;

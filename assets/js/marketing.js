@@ -50,7 +50,7 @@ function route() {
     span.className = `${a.className} off`.trim(); span.setAttribute('aria-disabled', 'true'); span.innerHTML = a.innerHTML;
     a.replaceWith(span);
   });
-  document.title = `${page.sub && page.sub !== 'Overview' ? page.sub : page.section} · Marketing Guidelines · POD Design`;
+  document.title = `${page.sub && page.sub !== 'Overview' ? page.sub : page.section} · Marketing Guidelines · POD Brand OS`;
   renderNav(key);
   // Same load-in as the brand guide. The channel tiles rise as one block, so their hover lift stays quick.
   revealContent(main);

@@ -132,7 +132,7 @@ function route() {
   const main = document.getElementById('page');
   main.innerHTML = page.html();
   main.dataset.layout = page.layout || '';
-  document.title = `${page.sub && page.sub !== 'Overview' ? page.sub : page.section} · Brand guidelines · POD Design`;
+  document.title = `${page.sub && page.sub !== 'Overview' ? page.sub : page.section} · Brand Guidelines · POD Brand OS`;
   renderNav(key);
   closeMenu();
   mountParticles();
